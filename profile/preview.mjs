@@ -9,7 +9,7 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const PORT = Number(process.env.PORT || 4173);
 
 function transformReadmeForMode(readmeHtml, mode, cacheBust) {
-  return readmeHtml.replace(/<picture>([\s\S]*?)<\/picture>/g, (_, inner) => {
+  const withModeImgs = readmeHtml.replace(/<picture>([\s\S]*?)<\/picture>/g, (_, inner) => {
     const targetSrc = inner.match(
       new RegExp(`<source[^>]*media="\\(prefers-color-scheme:\\s*${mode}\\)"[^>]*srcset="([^"]+)"`)
     );
@@ -19,6 +19,8 @@ function transformReadmeForMode(readmeHtml, mode, cacheBust) {
     const attrs = imgMatch[1].replace(/\bsrc="[^"]*"/, `src="/${targetSrc[1]}?t=${cacheBust}"`);
     return `<img${attrs}>`;
   });
+
+  return withModeImgs.replace(/<a\s+href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"');
 }
 
 function buildHtml({ readmeHtml, githubData, mode, bust }) {
@@ -144,6 +146,10 @@ function buildHtml({ readmeHtml, githubData, mode, bust }) {
     .markdown-body a {
       text-decoration: none;
       display: inline;
+      cursor: pointer;
+    }
+    .markdown-body a img {
+      cursor: pointer;
     }
   </style>
 </head>

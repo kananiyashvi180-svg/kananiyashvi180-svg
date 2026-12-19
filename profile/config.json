@@ -96,12 +96,12 @@
   ],
   "socials": [
     {
-      "id": "instagram",
-      "label": "Instagram",
-      "handle": "Configure Handle",
-      "url": "https://www.instagram.com/",
-      "icon": "siInstagram",
-      "isPlaceholder": true
+      "id": "youtube",
+      "label": "YouTube",
+      "handle": "@YashviKanani-777",
+      "url": "https://www.youtube.com/@YashviKanani-777",
+      "icon": "siYoutube",
+      "isPlaceholder": false
     },
     {
       "id": "github",
