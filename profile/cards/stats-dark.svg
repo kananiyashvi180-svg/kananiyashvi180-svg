@@ -180,7 +180,7 @@
         <rect class="gs7" x="66" y="114" width="48" height="14" rx="3" fill="#E1141A"/>
         <rect x="66" y="96" width="48" height="14" rx="3" fill="#1D0F11" opacity="0.55"/>
         <rect x="66" y="78" width="48" height="14" rx="3" fill="#1D0F11" opacity="0.55"/>
-        <text class="gs8" x="90" y="106" font-size="13" font-weight="700" text-anchor="middle" fill="#FBF3EC">504</text>
+        <text class="gs8" x="90" y="106" font-size="13" font-weight="700" text-anchor="middle" fill="#FBF3EC">506</text>
         <text x="90" y="284" font-size="12" font-weight="700" text-anchor="middle" fill="#A98F8B">Commits</text>
       </g>
   
