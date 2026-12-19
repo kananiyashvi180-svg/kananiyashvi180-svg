@@ -1,166 +1,39 @@
-<!-- ==================== HEADER ==================== -->
-
-<h1 align="center">⚡ YASHVI OS v1.0 ⚡</h1>
-<h3 align="center">🚀 Full Stack Developer | AI Builder | Digital Architect</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=2000&color=00F7FF&center=true&vCenter=true&width=800&lines=Booting+Yashvi+OS...;Loading+Developer+Modules...;Initializing+Creativity+Engine...;System+Ready+🚀"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="YASHVI — Full Stack Developer in Kalol, Gujarat, India" src="profile/cards/header-light.svg" width="100%"></picture>
 </p>
 
----
-
-<!-- ==================== SYSTEM PANEL ==================== -->
-
-## 🖥️ SYSTEM PANEL
-
-```yaml
-Name: Yashvi Kanani
-System: Developer OS
-Version: 1.0.0
-Location: India 🇮🇳
-Role: Full Stack Engineer
-Status: Building Future 🚀
-```
-
----
-
-<!-- ==================== AI CORE ==================== -->
-
-## 🤖 AI CORE
-
-```python
-class YashviAI:
-
-    def __init__(self):
-        self.skills = ["MERN Stack", "Frontend Magic", "Backend Logic"]
-        self.status = "Always Learning"
-    
-    def build(self):
-        return "Creating scalable & futuristic applications 🚀"
-
-    def mindset(self):
-        return ["Consistency", "Creativity", "Problem Solving"]
-
-yashvi = YashviAI()
-```
-
----
-
-<!-- ==================== TECH MATRIX ==================== -->
-
-## ⚙️ TECH MATRIX
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,react,nodejs,mongodb,tailwind,aws,git,github,figma&theme=dark"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="About Me — Chronological Git commit log" src="profile/cards/about-light.svg" width="100%"></picture>
 </p>
 
----
-
-<!-- ==================== POWER LEVEL ==================== -->
-
-## ⚡ POWER LEVEL
-
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kananiyashvi180-svg&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img src="https://streak-stats.demolab.com?user=kananiyashvi180-svg&theme=tokyonight&hide_border=true"/>
-
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Technology Stack — 16 technologies" src="profile/cards/stack-light.svg" width="100%"></picture>
 </p>
 
----
-
-<!-- ==================== PROJECT SIMULATION ==================== -->
-
-## 🧪 PROJECT SIMULATION
-
-```bash
-> Running Projects.exe...
-
-✔ DevPortfolio → Personal Brand System
-✔ Student Portal → Academic Ecosystem
-✔ AI Mentor → Intelligent Guidance Engine
-
-Status: All Systems Operational 🚀
-```
-
----
-
-<!-- ==================== NEURAL ACTIVITY ==================== -->
-
-## 🧠 NEURAL NETWORK ACTIVITY
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kananiyashvi180-svg&theme=react-dark&hide_border=true"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub Statistics" src="profile/cards/stats-light.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Most Used Languages 10x10 grid" src="profile/cards/languages-light.svg" width="49%"></picture>
 </p>
 
----
-
-<!-- ==================== CONNECT API ==================== -->
-
-## 🌐 CONNECT API
-
 <p align="center">
-
-<a href="https://linkedin.com/in/yashvi-kanani-8539a738a">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:yashvi.kanani.cg@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Connect-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="GitHub Contribution Streak calendar" src="profile/cards/streak-light.svg" width="100%"></picture>
 </p>
 
----
-
-<!-- ==================== SYSTEM LOG ==================== -->
-
-## 📡 SYSTEM LOG
-
-```diff
-+ Learning new technologies daily
-+ Building real-world projects
-+ Exploring AI integrations
-
-- Fear of bugs ❌
-- Giving up ❌
-```
-
----
-
-<!-- ==================== ACHIEVEMENTS ==================== -->
-
-## 🏆 ACHIEVEMENTS
-
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=kananiyashvi180-svg&theme=matrix&no-frame=true&row=1&column=7"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-header-light.svg"><img alt="Featured Projects heading" src="profile/cards/projects-header-light.svg" width="100%"></picture>
 </p>
 
----
-
-<!-- ==================== SNAKE ==================== -->
-
-## 🐍 SYSTEM ACTIVITY TRACKER
-
 <p align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg"/>
+  <a href="https://github.com/kananiyashvi180-svg/Arovia"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-arovia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-arovia-light.svg"><img alt="Arovia — Full-stack AI healthcare navigation and hospital discovery system built with React Native Expo and Node.js." src="profile/cards/project-arovia-light.svg" width="49%"></picture></a> <a href="https://github.com/kananiyashvi180-svg/Next-JS"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-monarch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-monarch-light.svg"><img alt="MONARCH — Minimalist full-stack home and lifestyle e-commerce platform built with Next.js 16, TypeScript, and MongoDB." src="profile/cards/project-monarch-light.svg" width="49%"></picture></a>
 </p>
 
----
-
-<!-- ==================== FINAL CORE ==================== -->
-
-## 🔥 FINAL CORE MESSAGE
-
-```js
-while(true) {
-   learn();
-   build();
-   improve();
-}
-```
+<p align="center">
+  <a href="https://github.com/kananiyashvi180-svg/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-portfolio-light.svg"><img alt="Portfolio — Developer portfolio built with React, Vite, and Tailwind CSS featuring smooth animations and SEO optimization." src="profile/cards/project-portfolio-light.svg" width="49%"></picture></a> <a href="https://github.com/kananiyashvi180-svg/Room-booking-management"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-equipbook-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-equipbook-light.svg"><img alt="Room-booking-management — EquipBook campus equipment and resource booking management system built with Next.js, TypeScript, and MongoDB." src="profile/cards/project-equipbook-light.svg" width="49%"></picture></a>
+</p>
 
 <p align="center">
-💡 <b>"Not just coding... I'm engineering the future."</b>
+  <a href="https://www.instagram.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/social-instagram-light.svg"><img alt="Instagram — Configure Handle" src="profile/cards/social-instagram-light.svg" width="23%"></picture></a> <a href="https://github.com/kananiyashvi180-svg"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/social-github-light.svg"><img alt="GitHub — @kananiyashvi180-svg" src="profile/cards/social-github-light.svg" width="23%"></picture></a> <a href="https://www.linkedin.com/in/yashvi-kanani-8539a738a/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/social-linkedin-light.svg"><img alt="LinkedIn — yashvi-kanani" src="profile/cards/social-linkedin-light.svg" width="23%"></picture></a> <a href="mailto:yashvi.kanani.cg@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/social-email-light.svg"><img alt="Email — yashvi.kanani.cg@gmail.com" src="profile/cards/social-email-light.svg" width="23%"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="Git push origin main terminal footer" src="profile/cards/footer-light.svg" width="100%"></picture>
 </p>

@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "username": "kananiyashvi180-svg",
+    "displayName": "YASHVI",
+    "fullName": "Yashvi Kanani",
+    "role": "Full Stack Developer",
+    "location": "Kalol, Gujarat, India",
+    "currentFocus": "Building full-stack applications and AI-powered tools.",
+    "learning": "Advanced Next.js, TypeScript, Docker, Kubernetes and DevOps.",
+    "previousAchievement": "Building and deploying full-stack applications.",
+    "startedCodingYear": 2024,
+    "portraitPath": "profile/assets/yashvi-halftone.png",
+    "portraitGridSize": 40
+  },
+  "aboutCommits": [
+    {
+      "hash": "9f4c2a1",
+      "branch": "HEAD -> main",
+      "date": "2026-12",
+      "message": "Currently building full-stack and AI-powered applications."
+    },
+    {
+      "hash": "7d2e8b4",
+      "branch": "",
+      "date": "2026-09",
+      "message": "Learning advanced development technologies."
+    },
+    {
+      "hash": "4b91c03",
+      "branch": "",
+      "date": "2025-11",
+      "message": "Previously shipped full-stack projects."
+    },
+    {
+      "hash": "1a07f5e",
+      "branch": "",
+      "date": "2024-01",
+      "message": "Started coding in 2024."
+    }
+  ],
+  "techStack": [
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "React.js", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Express.js", "icon": "siExpress" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "SQL", "icon": "siPostgresql" },
+    { "name": "React Native", "icon": "siReact" },
+    { "name": "Tailwind CSS", "icon": "siTailwindcss" },
+    { "name": "HTML5", "icon": "siHtml5" },
+    { "name": "CSS3", "icon": "siCss" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Postman", "icon": "siPostman" }
+  ],
+  "projects": [
+    {
+      "id": "arovia",
+      "name": "Arovia",
+      "repo": "Arovia",
+      "url": "https://github.com/kananiyashvi180-svg/Arovia",
+      "description": "Full-stack AI healthcare navigation and hospital discovery system built with React Native Expo and Node.js.",
+      "language": "JavaScript",
+      "tags": ["React Native", "Node.js", "Express.js"]
+    },
+    {
+      "id": "monarch",
+      "name": "MONARCH",
+      "repo": "Next-JS",
+      "url": "https://github.com/kananiyashvi180-svg/Next-JS",
+      "description": "Minimalist full-stack home and lifestyle e-commerce platform built with Next.js 16, TypeScript, and MongoDB.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "TypeScript", "MongoDB"]
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio",
+      "repo": "Portfolio",
+      "url": "https://github.com/kananiyashvi180-svg/Portfolio",
+      "description": "Developer portfolio built with React, Vite, and Tailwind CSS featuring smooth animations and SEO optimization.",
+      "language": "JavaScript",
+      "tags": ["React.js", "Tailwind CSS", "JavaScript"]
+    },
+    {
+      "id": "equipbook",
+      "name": "Room-booking-management",
+      "repo": "Room-booking-management",
+      "url": "https://github.com/kananiyashvi180-svg/Room-booking-management",
+      "description": "EquipBook campus equipment and resource booking management system built with Next.js, TypeScript, and MongoDB.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "TypeScript", "MongoDB"]
+    }
+  ],
+  "socials": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "Configure Handle",
+      "url": "https://www.instagram.com/",
+      "icon": "siInstagram",
+      "isPlaceholder": true
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@kananiyashvi180-svg",
+      "url": "https://github.com/kananiyashvi180-svg",
+      "icon": "siGithub",
+      "isPlaceholder": false
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "yashvi-kanani",
+      "url": "https://www.linkedin.com/in/yashvi-kanani-8539a738a/",
+      "icon": "linkedin",
+      "isPlaceholder": false
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "yashvi.kanani.cg@gmail.com",
+      "url": "mailto:yashvi.kanani.cg@gmail.com",
+      "icon": "siGmail",
+      "isPlaceholder": false
+    }
+  ],
+  "themes": {
+    "light": {
+      "background": "#FBF3EC",
+      "surface": "#F6EAE3",
+      "border": "#EAD3CC",
+      "primaryText": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "pixels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portraitShades": [
+        "#F7C6BF",
+        "#F4A79E",
+        "#F08A80",
+        "#DE5254",
+        "#E1141A",
+        "#9A0B10",
+        "#4A070A"
+      ]
+    },
+    "dark": {
+      "background": "#140A0B",
+      "surface": "#1D0F11",
+      "border": "#2E1A1C",
+      "primaryText": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "pixels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portraitShades": [
+        "#FAD5CF",
+        "#FFA6A0",
+        "#FF7C7E",
+        "#FF5A5E",
+        "#E1141A",
+        "#9A1218",
+        "#5A0D12"
+      ]
+    }
+  },
+  "animation": {
+    "cycleSeconds": 12,
+    "buildEndPercent": 16,
+    "holdEndPercent": 88,
+    "clearEndPercent": 95
+  },
+  "footer": {
+    "command": "git push origin main",
+    "completionMessage": "Everything up-to-date."
+  }
+}
