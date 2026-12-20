@@ -1,7 +1,7 @@
 {
   "username": "kananiyashvi180-svg",
   "isSample": false,
-  "fetchedAt": "2026-12-19T09:24:05.547Z",
+  "fetchedAt": "2026-12-20T09:00:27.380Z",
   "stats": {
     "commits": 506,
     "pullRequests": 92,
@@ -13,7 +13,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "size": 1834198,
+      "size": 1834416,
       "percentage": 40,
       "color": "#f1e05a"
     },
@@ -45,45 +45,6 @@
   "calendar": {
     "totalContributions": 651,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-12-14",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-12-15",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-12-16",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-12-17",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-12-18",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-12-19",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-12-20",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -2109,6 +2070,15 @@
             "date": "2026-12-19",
             "contributionCount": 3,
             "contributionLevel": "FIRST_QUARTILE"
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-20",
+            "contributionCount": 0,
+            "contributionLevel": "NONE"
           }
         ]
       }
