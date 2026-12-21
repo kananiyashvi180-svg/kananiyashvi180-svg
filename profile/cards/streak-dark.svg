@@ -238,7 +238,7 @@
     <g class="sk0">
       <rect x="36" y="66" width="384" height="72" rx="10" fill="#1D0F11" stroke="#2E1A1C" stroke-width="1.1"/>
       <text x="52" y="90" font-size="11.5" font-weight="700" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
-      <text x="52" y="120" font-size="22" font-weight="700" fill="#FBF3EC">651</text>
+      <text x="52" y="120" font-size="22" font-weight="700" fill="#FBF3EC">654</text>
       <text x="404" y="118" font-size="11" font-weight="400" text-anchor="end" fill="#A98F8B">Past 12 months</text>
     </g>
   
@@ -246,7 +246,7 @@
       <rect x="448" y="66" width="384" height="72" rx="10" fill="#1D0F11" stroke="#2E1A1C" stroke-width="1.1"/>
       <text x="464" y="90" font-size="11.5" font-weight="700" fill="#A98F8B">CURRENT STREAK</text>
       <text x="464" y="120" font-size="22" font-weight="700" fill="#FBF3EC">1 days</text>
-      <text x="816" y="118" font-size="11" font-weight="400" text-anchor="end" fill="#A98F8B">Dec 19, 2026 - Dec 19, 2026</text>
+      <text x="816" y="118" font-size="11" font-weight="400" text-anchor="end" fill="#A98F8B">Dec 21, 2026 - Dec 21, 2026</text>
     </g>
   
     <g class="sk4">
@@ -620,5 +620,6 @@
   <rect class="sk16" x="1206.1" y="255" width="15" height="15" rx="3" fill="#24100F"/>
   <rect class="sk16" x="1206.1" y="274" width="15" height="15" rx="3" fill="#5A0D12"/>
   <rect class="sk16" x="1229.0" y="160" width="15" height="15" rx="3" fill="#24100F"/>
+  <rect class="sk16" x="1229.0" y="179" width="15" height="15" rx="3" fill="#5A0D12"/>
 
 </svg>
