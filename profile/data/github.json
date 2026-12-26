@@ -1,37 +1,37 @@
 {
   "username": "kananiyashvi180-svg",
   "isSample": false,
-  "fetchedAt": "2026-12-25T09:55:25.118Z",
+  "fetchedAt": "2026-12-26T09:27:31.846Z",
   "stats": {
-    "commits": 508,
+    "commits": 510,
     "pullRequests": 93,
     "issues": 2,
     "stars": 4,
-    "publicRepos": 86,
+    "publicRepos": 87,
     "followers": 0
   },
   "languages": [
     {
-      "name": "JavaScript",
-      "size": 1834416,
-      "percentage": 40,
-      "color": "#f1e05a"
+      "name": "TypeScript",
+      "size": 1997021,
+      "percentage": 42,
+      "color": "#3178c6"
     },
     {
-      "name": "TypeScript",
-      "size": 1744820,
-      "percentage": 39,
-      "color": "#3178c6"
+      "name": "JavaScript",
+      "size": 1834855,
+      "percentage": 38,
+      "color": "#f1e05a"
     },
     {
       "name": "HTML",
       "size": 645218,
-      "percentage": 14,
+      "percentage": 13,
       "color": "#e34c26"
     },
     {
       "name": "CSS",
-      "size": 285237,
+      "size": 286983,
       "percentage": 6,
       "color": "#663399"
     },
@@ -43,7 +43,7 @@
     }
   ],
   "calendar": {
-    "totalContributions": 654,
+    "totalContributions": 657,
     "weeks": [
       {
         "contributionDays": [
@@ -2104,14 +2104,19 @@
             "date": "2026-12-25",
             "contributionCount": 0,
             "contributionLevel": "NONE"
+          },
+          {
+            "date": "2026-12-26",
+            "contributionCount": 3,
+            "contributionLevel": "FIRST_QUARTILE"
           }
         ]
       }
     ],
     "currentStreak": {
-      "length": 0,
-      "startDate": null,
-      "endDate": null
+      "length": 1,
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26"
     },
     "longestStreak": {
       "length": 5,

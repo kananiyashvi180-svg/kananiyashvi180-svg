@@ -252,8 +252,8 @@
   <rect class="lg5" x="181" y="137" width="17" height="17" rx="3.5" fill="#FF5A5E" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg5" x="202" y="137" width="17" height="17" rx="3.5" fill="#FF5A5E" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg5" x="223" y="137" width="17" height="17" rx="3.5" fill="#FF5A5E" stroke="#2E1A1C" stroke-width="0.6"/>
-  <rect class="lg6" x="34" y="158" width="17" height="17" rx="3.5" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.6"/>
-  <rect class="lg6" x="55" y="158" width="17" height="17" rx="3.5" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.6"/>
+  <rect class="lg6" x="34" y="158" width="17" height="17" rx="3.5" fill="#FF5A5E" stroke="#2E1A1C" stroke-width="0.6"/>
+  <rect class="lg6" x="55" y="158" width="17" height="17" rx="3.5" fill="#FF5A5E" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg6" x="76" y="158" width="17" height="17" rx="3.5" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg6" x="97" y="158" width="17" height="17" rx="3.5" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg6" x="118" y="158" width="17" height="17" rx="3.5" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.6"/>
@@ -291,7 +291,7 @@
   <rect class="lg11" x="160" y="221" width="17" height="17" rx="3.5" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg11" x="181" y="221" width="17" height="17" rx="3.5" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg11" x="202" y="221" width="17" height="17" rx="3.5" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.6"/>
-  <rect class="lg11" x="223" y="221" width="17" height="17" rx="3.5" fill="#9A1218" stroke="#2E1A1C" stroke-width="0.6"/>
+  <rect class="lg11" x="223" y="221" width="17" height="17" rx="3.5" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg12" x="34" y="242" width="17" height="17" rx="3.5" fill="#9A1218" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg12" x="55" y="242" width="17" height="17" rx="3.5" fill="#9A1218" stroke="#2E1A1C" stroke-width="0.6"/>
   <rect class="lg12" x="76" y="242" width="17" height="17" rx="3.5" fill="#9A1218" stroke="#2E1A1C" stroke-width="0.6"/>
@@ -315,26 +315,26 @@
   
       <g class="lg4">
         <rect x="286" y="80" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#2E1A1C" stroke-width="0.8"/>
-        <text x="312" y="93" font-size="13.5" font-weight="700" fill="#FBF3EC">JavaScript</text>
-        <text x="592" y="93" font-size="13.5" font-weight="700" text-anchor="end" fill="#A98F8B">40%</text>
+        <text x="312" y="93" font-size="13.5" font-weight="700" fill="#FBF3EC">TypeScript</text>
+        <text x="592" y="93" font-size="13.5" font-weight="700" text-anchor="end" fill="#A98F8B">42%</text>
         <rect x="286" y="100" width="306" height="4" rx="2" fill="#1D0F11"/>
-        <rect x="286" y="100" width="122" height="4" rx="2" fill="#FF5A5E"/>
+        <rect x="286" y="100" width="129" height="4" rx="2" fill="#FF5A5E"/>
       </g>
   
       <g class="lg6">
         <rect x="286" y="118" width="16" height="16" rx="4" fill="#E1141A" stroke="#2E1A1C" stroke-width="0.8"/>
-        <text x="312" y="131" font-size="13.5" font-weight="700" fill="#FBF3EC">TypeScript</text>
-        <text x="592" y="131" font-size="13.5" font-weight="700" text-anchor="end" fill="#A98F8B">39%</text>
+        <text x="312" y="131" font-size="13.5" font-weight="700" fill="#FBF3EC">JavaScript</text>
+        <text x="592" y="131" font-size="13.5" font-weight="700" text-anchor="end" fill="#A98F8B">38%</text>
         <rect x="286" y="138" width="306" height="4" rx="2" fill="#1D0F11"/>
-        <rect x="286" y="138" width="119" height="4" rx="2" fill="#E1141A"/>
+        <rect x="286" y="138" width="116" height="4" rx="2" fill="#E1141A"/>
       </g>
   
       <g class="lg8">
         <rect x="286" y="156" width="16" height="16" rx="4" fill="#9A1218" stroke="#2E1A1C" stroke-width="0.8"/>
         <text x="312" y="169" font-size="13.5" font-weight="700" fill="#FBF3EC">HTML</text>
-        <text x="592" y="169" font-size="13.5" font-weight="700" text-anchor="end" fill="#A98F8B">14%</text>
+        <text x="592" y="169" font-size="13.5" font-weight="700" text-anchor="end" fill="#A98F8B">13%</text>
         <rect x="286" y="176" width="306" height="4" rx="2" fill="#1D0F11"/>
-        <rect x="286" y="176" width="43" height="4" rx="2" fill="#9A1218"/>
+        <rect x="286" y="176" width="40" height="4" rx="2" fill="#9A1218"/>
       </g>
   
       <g class="lg10">
